@@ -1,0 +1,8 @@
+{
+  "name": "chat-toolbox",
+  "version": "1.0.0",
+  "description": "Micro-skills for working conversations: /sup to catch up, /back to return from a sidetrack, /next to brief the next item in a list, /wrap to surface what's unresolved, /tune to infer refinements to a skill from how its output was changed, /pan to pan logs and transcripts for signal.",
+  "dependencies": [
+    "pan"
+  ]
+}
